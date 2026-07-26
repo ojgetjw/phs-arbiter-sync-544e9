@@ -1,0 +1,16 @@
+{
+    "name": "phs-arbiter-sync",
+    "version": "1.0.0",
+    "description": "PHS Arbiter Live calendar sync - Fetches and serves game data",
+    "main": "scripts/sync.js",
+    "scripts": {
+          "sync": "node scripts/sync.js"
+    },
+    "keywords": ["arbiter", "phs", "calendar", "sync"],
+    "author": "twood",
+    "license": "MIT",
+    "dependencies": {},
+    "engines": {
+          "node": "18.x"
+    }
+}
